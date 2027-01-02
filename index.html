@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BriefReady | AI Project Brief</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>BriefReady</h2>
+  <span>✧ Powered by Gemini</span>
+</header>
+
+<main>
+  <p class="tag">A CLEARER START TO EVERY PROJECT</p>
+
+  <h1>Big ideas.<br><span>Clear briefs.</span></h1>
+
+  <p class="intro">
+    Turn messy client requests into clear,
+    actionable project briefs with AI.
+  </p>
+
+  <section class="card">
+    <h3>01 &nbsp; The client request</h3>
+
+    <label>What did your client say?</label>
+
+    <textarea id="request"
+      placeholder="Paste your client's message or project idea here..."></textarea>
+
+    <p class="examples">Try an example</p>
+
+    <button class="example" onclick="useExample('website')">
+      Business website →
+    </button>
+
+    <button class="example" onclick="useExample('portfolio')">
+      Portfolio →
+    </button>
+
+    <button class="example" onclick="useExample('app')">
+      Web application →
+    </button>
+
+    <label>Project name</label>
+    <input id="projectName" placeholder="Enter project name">
+
+    <label>Project type</label>
+    <select id="projectType">
+      <option>Business Website</option>
+      <option>Portfolio</option>
+      <option>Web Application</option>
+      <option>E-commerce</option>
+      <option>Mobile Application</option>
+    </select>
+
+    <label>Additional details</label>
+    <textarea id="extra"
+      placeholder="Budget, timeline, target audience..."></textarea>
+
+    <button id="generate" onclick="generateBrief()">
+      ✧ Generate Project Brief →
+    </button>
+
+    <p id="status"></p>
+  </section>
+
+  <section class="card output">
+    <h3>02 &nbsp; Your project brief</h3>
+    <div id="result">
+      <h2>Your next project, well-defined.</h2>
+      <p>Your AI-generated project brief will appear here.</p>
+    </div>
+
+    <button id="copy" onclick="copyBrief()">Copy brief</button>
+    <button id="download" onclick="downloadBrief()">Download brief</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
